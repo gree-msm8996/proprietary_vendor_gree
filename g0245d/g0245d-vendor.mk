@@ -56,8 +56,11 @@ PRODUCT_COPY_FILES += \
     vendor/gree/g0245d/proprietary/vendor/lib/libflash_pmic.so:$(TARGET_COPY_OUT_VENDOR)/lib/libflash_pmic.so \
     vendor/gree/g0245d/proprietary/vendor/lib/libmmcamera_imx258_cmb200_eeprom.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_imx258_cmb200_eeprom.so \
     vendor/gree/g0245d/proprietary/vendor/lib64/libfp_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfp_client.so \
-    vendor/gree/g0245d/proprietary/vendor/lib64/libfpalgorithm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfpalgorithm.so \
-    vendor/gree/g0245d/proprietary/vendor/lib64/libfpservice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfpservice.so
+    vendor/gree/g0245d/proprietary/vendor/lib64/libfpalgorithm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfpalgorithm.so
+# libfpservice.so is NOT installed from here: the shipped copy is the patched
+# one in device/gree/g0245d/fingerprint/ (is_screen_on -> `mov w0,#1; ret`,
+# fixes the gx_fpd SIGSEGV on lock-screen unlock). This tree keeps the pristine
+# G0215D blob (sha1 bf1fcf2d...) as the patch input / reference only.
 
 # 相机 blob（stock 对齐后新增，见 work/stock-camera/sync-vendor-blobs.sh）
 PRODUCT_COPY_FILES += \
