@@ -28,8 +28,7 @@ PRODUCT_COPY_FILES += \
     vendor/gree/g0245d/proprietary/system/etc/firmware/a530_zap.elf:$(TARGET_COPY_OUT_SYSTEM)/etc/firmware/a530_zap.elf \
     vendor/gree/g0245d/proprietary/system/etc/firmware/a530_zap.mdt:$(TARGET_COPY_OUT_SYSTEM)/etc/firmware/a530_zap.mdt \
     vendor/gree/g0245d/proprietary/system/etc/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_SYSTEM)/etc/firmware/tfa98xx.cnt \
-    vendor/gree/g0245d/proprietary/vendor/bin/gx_fpd:$(TARGET_COPY_OUT_VENDOR)/bin/gx_fpd \
-    vendor/gree/g0245d/proprietary/vendor/lib/libactuator_dw9800w_imx258.so:$(TARGET_COPY_OUT_VENDOR)/lib/libactuator_dw9800w_imx258.so \
+        vendor/gree/g0245d/proprietary/vendor/lib/libactuator_dw9800w_imx258.so:$(TARGET_COPY_OUT_VENDOR)/lib/libactuator_dw9800w_imx258.so \
     vendor/gree/g0245d/proprietary/vendor/lib/libchromatix_imx258_4k_preview_bu64244gwz.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx258_4k_preview_bu64244gwz.so \
     vendor/gree/g0245d/proprietary/vendor/lib/libchromatix_imx258_4k_video_bu64244gwz.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx258_4k_video_bu64244gwz.so \
     vendor/gree/g0245d/proprietary/vendor/lib/libchromatix_imx258_common.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx258_common.so \
