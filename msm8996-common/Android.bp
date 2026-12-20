@@ -197,3 +197,6739 @@ cc_prebuilt_binary {
 	prefer: true,
 }
 
+
+cc_prebuilt_library_shared {
+	name: "com.qualcomm.qti.ant@1.0",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/lib/com.qualcomm.qti.ant@1.0.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/lib64/com.qualcomm.qti.ant@1.0.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.qualcomm.qti.wifidisplayhal@1.0",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/com.qualcomm.qti.wifidisplayhal@1.0.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libFileMux",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libFileMux.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/system/lib64/libFileMux.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libOmxMux",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libOmxMux.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libmmosal",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libmmosal.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/system/lib64/libmmosal.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libmmparser_lite",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libmmparser_lite.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/system/lib64/libmmparser_lite.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libmmrtpdecoder",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libmmrtpdecoder.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libmmrtpencoder",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libmmrtpencoder.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdavenhancements",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdavenhancements.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdclient",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdclient.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/system/lib64/libwfdclient.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdcodecv4l2",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdcodecv4l2.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdcommonutils",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdcommonutils.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdconfigutils",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdconfigutils.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdmminterface",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdmminterface.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdmmsink",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdmmsink.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdmmsrc",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdmmsrc.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdnative",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdnative.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/system/lib64/libwfdnative.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdrtsp",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdrtsp.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdservice",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdservice.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfdsm",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfdsm.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfduibcinterface",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfduibcinterface.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfduibcsink",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfduibcsink.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfduibcsinkinterface",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfduibcsinkinterface.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfduibcsrc",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfduibcsrc.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libwfduibcsrcinterface",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/system/lib/libwfduibcsrcinterface.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_prod_libaptXHD_encoder",
+	owner: "gree",
+	stem: "libaptXHD_encoder",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/product/lib64/libaptXHD_encoder.so"],
+		},
+	},
+	compile_multilib: "64",
+	product_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_prod_libaptX_encoder",
+	owner: "gree",
+	stem: "libaptX_encoder",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/product/lib64/libaptX_encoder.so"],
+		},
+	},
+	compile_multilib: "64",
+	product_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_com_qualcomm_qti_dpm_api_1_0",
+	owner: "gree",
+	stem: "com.qualcomm.qti.dpm.api@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/com.qualcomm.qti.dpm.api@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_com_qualcomm_qti_imscmservice_1_0",
+	owner: "gree",
+	stem: "com.qualcomm.qti.imscmservice@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/com.qualcomm.qti.imscmservice@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_com_quicinc_cne_api_1_0",
+	owner: "gree",
+	stem: "com.quicinc.cne.api@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/com.quicinc.cne.api@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_com_quicinc_cne_api_1_1",
+	owner: "gree",
+	stem: "com.quicinc.cne.api@1.1",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/com.quicinc.cne.api@1.1.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_com_quicinc_cne_constants_1_0",
+	owner: "gree",
+	stem: "com.quicinc.cne.constants@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/com.quicinc.cne.constants@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_com_quicinc_cne_constants_2_0",
+	owner: "gree",
+	stem: "com.quicinc.cne.constants@2.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/com.quicinc.cne.constants@2.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_com_quicinc_cne_constants_2_1",
+	owner: "gree",
+	stem: "com.quicinc.cne.constants@2.1",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/com.quicinc.cne.constants@2.1.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_lib_imscamera",
+	owner: "gree",
+	stem: "lib-imscamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/lib-imscamera.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_lib_imsvideocodec",
+	owner: "gree",
+	stem: "lib-imsvideocodec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/lib-imsvideocodec.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_lib_imsvt",
+	owner: "gree",
+	stem: "lib-imsvt",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/lib-imsvt.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_lib_imsvtextutils",
+	owner: "gree",
+	stem: "lib-imsvtextutils",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/lib-imsvtextutils.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_lib_imsvtutils",
+	owner: "gree",
+	stem: "lib-imsvtutils",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/lib-imsvtutils.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_libdiag_system",
+	owner: "gree",
+	stem: "libdiag_system",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/libdiag_system.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_libdpmctmgr",
+	owner: "gree",
+	stem: "libdpmctmgr",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/libdpmctmgr.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_libdpmfdmgr",
+	owner: "gree",
+	stem: "libdpmfdmgr",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/libdpmfdmgr.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_libdpmframework",
+	owner: "gree",
+	stem: "libdpmframework",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/libdpmframework.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_libdpmtcm",
+	owner: "gree",
+	stem: "libdpmtcm",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/libdpmtcm.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_libimscamera_jni",
+	owner: "gree",
+	stem: "libimscamera_jni",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/libimscamera_jni.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_libimsmedia_jni",
+	owner: "gree",
+	stem: "libimsmedia_jni",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/libimsmedia_jni.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_librcc",
+	owner: "gree",
+	stem: "librcc",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/librcc.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_sext_vendor_qti_imsrtpservice_1_0",
+	owner: "gree",
+	stem: "vendor.qti.imsrtpservice@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/vendor.qti.imsrtpservice@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	system_ext_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_com_qualcomm_qti_ant_1_0",
+	owner: "gree",
+	stem: "com.qualcomm.qti.ant@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.qualcomm.qti.ant@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_com_qualcomm_qti_ant_1_0_vendor",
+	owner: "gree",
+	stem: "com.qualcomm.qti.ant@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.qualcomm.qti.ant@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_com_qualcomm_qti_dpm_api_1_0",
+	owner: "gree",
+	stem: "com.qualcomm.qti.dpm.api@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.qualcomm.qti.dpm.api@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_com_qualcomm_qti_imscmservice_1_0_vendor",
+	owner: "gree",
+	stem: "com.qualcomm.qti.imscmservice@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.qualcomm.qti.imscmservice@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_com_qualcomm_qti_wifidisplayhal_1_0_halimpl",
+	owner: "gree",
+	stem: "com.qualcomm.qti.wifidisplayhal@1.0-halimpl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/com.qualcomm.qti.wifidisplayhal@1.0-halimpl.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_com_qualcomm_qti_wifidisplayhal_1_0",
+	owner: "gree",
+	stem: "com.qualcomm.qti.wifidisplayhal@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/com.qualcomm.qti.wifidisplayhal@1.0.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_lib_imsSDP",
+	owner: "gree",
+	stem: "lib-imsSDP",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib-imsSDP.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_lib_imscmservice",
+	owner: "gree",
+	stem: "lib-imscmservice",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib-imscmservice.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_lib_imsdpl",
+	owner: "gree",
+	stem: "lib-imsdpl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib-imsdpl.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_lib_imsqimf",
+	owner: "gree",
+	stem: "lib-imsqimf",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib-imsqimf.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_lib_imsxml",
+	owner: "gree",
+	stem: "lib-imsxml",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib-imsxml.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_lib_rtpcommon",
+	owner: "gree",
+	stem: "lib-rtpcommon",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib-rtpcommon.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_lib_rtpcore",
+	owner: "gree",
+	stem: "lib-rtpcore",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib-rtpcore.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_lib_rtpdaemoninterface",
+	owner: "gree",
+	stem: "lib-rtpdaemoninterface",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib-rtpdaemoninterface.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_lib_rtpsl",
+	owner: "gree",
+	stem: "lib-rtpsl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib-rtpsl.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_lib_uceservice",
+	owner: "gree",
+	stem: "lib-uceservice",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/lib-uceservice.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libC2D2",
+	owner: "gree",
+	stem: "libC2D2",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libC2D2.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libC2D2.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libCB",
+	owner: "gree",
+	stem: "libCB",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libCB.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libCB.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libDRPlugin",
+	owner: "gree",
+	stem: "libDRPlugin",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libDRPlugin.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libGPreqcancel",
+	owner: "gree",
+	stem: "libGPreqcancel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libGPreqcancel.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libGPreqcancel_svc",
+	owner: "gree",
+	stem: "libGPreqcancel_svc",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libGPreqcancel_svc.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxAacDec",
+	owner: "gree",
+	stem: "libOmxAacDec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxAacDec.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxAlacDec",
+	owner: "gree",
+	stem: "libOmxAlacDec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxAlacDec.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxAlacDecSw",
+	owner: "gree",
+	stem: "libOmxAlacDecSw",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxAlacDecSw.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxAmrDec",
+	owner: "gree",
+	stem: "libOmxAmrDec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxAmrDec.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxAmrwbplusDec",
+	owner: "gree",
+	stem: "libOmxAmrwbplusDec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxAmrwbplusDec.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxApeDec",
+	owner: "gree",
+	stem: "libOmxApeDec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxApeDec.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxApeDecSw",
+	owner: "gree",
+	stem: "libOmxApeDecSw",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxApeDecSw.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxEvrcDec",
+	owner: "gree",
+	stem: "libOmxEvrcDec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxEvrcDec.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxQcelp13Dec",
+	owner: "gree",
+	stem: "libOmxQcelp13Dec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxQcelp13Dec.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxVideoDSMode",
+	owner: "gree",
+	stem: "libOmxVideoDSMode",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxVideoDSMode.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxVpp",
+	owner: "gree",
+	stem: "libOmxVpp",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxVpp.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOmxWmaDec",
+	owner: "gree",
+	stem: "libOmxWmaDec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOmxWmaDec.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libOpenCL",
+	owner: "gree",
+	stem: "libOpenCL",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libOpenCL.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libOpenCL.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libQSEEComAPI",
+	owner: "gree",
+	stem: "libQSEEComAPI",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libQSEEComAPI.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libQSEEComAPI.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libRSDriver_adreno",
+	owner: "gree",
+	stem: "libRSDriver_adreno",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libRSDriver_adreno.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libRSDriver_adreno.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libacdb_fts",
+	owner: "gree",
+	stem: "libacdb-fts",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libacdb-fts.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libacdb-fts.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libacdbloader",
+	owner: "gree",
+	stem: "libacdbloader",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libacdbloader.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libacdbloader.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libacdbrtac",
+	owner: "gree",
+	stem: "libacdbrtac",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libacdbrtac.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libacdbrtac.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libadiertac",
+	owner: "gree",
+	stem: "libadiertac",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libadiertac.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libadiertac.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libadm",
+	owner: "gree",
+	stem: "libadm",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libadm.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libadpcmdec",
+	owner: "gree",
+	stem: "libadpcmdec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libadpcmdec.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libadreno_utils",
+	owner: "gree",
+	stem: "libadreno_utils",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libadreno_utils.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libadreno_utils.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libadsp_default_listener",
+	owner: "gree",
+	stem: "libadsp_default_listener",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libadsp_default_listener.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libadsp_default_listener.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libadsp_hvx_callback_skel",
+	owner: "gree",
+	stem: "libadsp_hvx_callback_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libadsp_hvx_callback_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libadsp_hvx_stub",
+	owner: "gree",
+	stem: "libadsp_hvx_stub",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libadsp_hvx_stub.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libadsprpc",
+	owner: "gree",
+	stem: "libadsprpc",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libadsprpc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libadsprpc.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libaudcal",
+	owner: "gree",
+	stem: "libaudcal",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libaudcal.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libaudcal.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libaudioalsa",
+	owner: "gree",
+	stem: "libaudioalsa",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libaudioalsa.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libaudioalsa.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libbccQTI",
+	owner: "gree",
+	stem: "libbccQTI",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libbccQTI.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libbccQTI.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libbt_hidlclient",
+	owner: "gree",
+	stem: "libbt-hidlclient",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libbt-hidlclient.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libbtnv",
+	owner: "gree",
+	stem: "libbtnv",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libbtnv.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libc2d30_bltlib",
+	owner: "gree",
+	stem: "libc2d30_bltlib",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libc2d30_bltlib.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libc2d30_bltlib.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libcacertclient",
+	owner: "gree",
+	stem: "libcacertclient",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcacertclient.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libcne",
+	owner: "gree",
+	stem: "libcne",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcne.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libcneapiclient",
+	owner: "gree",
+	stem: "libcneapiclient",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcneapiclient.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libcneoplookup",
+	owner: "gree",
+	stem: "libcneoplookup",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcneoplookup.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libcneqmiutils",
+	owner: "gree",
+	stem: "libcneqmiutils",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcneqmiutils.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libconfigdb",
+	owner: "gree",
+	stem: "libconfigdb",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libconfigdb.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libdataitems",
+	owner: "gree",
+	stem: "libdataitems",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libdataitems.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libdiag",
+	owner: "gree",
+	stem: "libdiag",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libdiag.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libdiag.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libdisp_aba",
+	owner: "gree",
+	stem: "libdisp-aba",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libdisp-aba.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libdpmqmihal",
+	owner: "gree",
+	stem: "libdpmqmihal",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libdpmqmihal.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libdrmfs",
+	owner: "gree",
+	stem: "libdrmfs",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libdrmfs.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libdrmtime",
+	owner: "gree",
+	stem: "libdrmtime",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libdrmtime.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libdrplugin_client",
+	owner: "gree",
+	stem: "libdrplugin_client",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libdrplugin_client.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libdsi_netctrl",
+	owner: "gree",
+	stem: "libdsi_netctrl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libdsi_netctrl.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libdsi_netctrl.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libdsutils",
+	owner: "gree",
+	stem: "libdsutils",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libdsutils.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libdsutils.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libevent_observer",
+	owner: "gree",
+	stem: "libevent_observer",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libevent_observer.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libfastcvadsp_stub",
+	owner: "gree",
+	stem: "libfastcvadsp_stub",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libfastcvadsp_stub.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libfastcvadsp_stub.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libfastcvopt",
+	owner: "gree",
+	stem: "libfastcvopt",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libfastcvopt.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libfastcvopt.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libflp",
+	owner: "gree",
+	stem: "libflp",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libflp.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libgeofence",
+	owner: "gree",
+	stem: "libgeofence",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libgeofence.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libgpustats",
+	owner: "gree",
+	stem: "libgpustats",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libgpustats.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libgpustats.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libgsl",
+	owner: "gree",
+	stem: "libgsl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libgsl.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libgsl.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libhdr_tm",
+	owner: "gree",
+	stem: "libhdr_tm",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libhdr_tm.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libhdr_tm.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libidl",
+	owner: "gree",
+	stem: "libidl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libidl.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libidl.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libizat_client_api",
+	owner: "gree",
+	stem: "libizat_client_api",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libizat_client_api.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libizat_core",
+	owner: "gree",
+	stem: "libizat_core",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libizat_core.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libjpegdhw",
+	owner: "gree",
+	stem: "libjpegdhw",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libjpegdhw.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libjpegdmahw",
+	owner: "gree",
+	stem: "libjpegdmahw",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libjpegdmahw.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libjpegehw",
+	owner: "gree",
+	stem: "libjpegehw",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libjpegehw.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_liblbs_core",
+	owner: "gree",
+	stem: "liblbs_core",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/liblbs_core.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_liblearningmodule",
+	owner: "gree",
+	stem: "liblearningmodule",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/liblearningmodule.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libllvm_glnext",
+	owner: "gree",
+	stem: "libllvm-glnext",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libllvm-glnext.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libllvm-glnext.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libllvm_qcom",
+	owner: "gree",
+	stem: "libllvm-qcom",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libllvm-qcom.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libllvm-qcom.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libloc_api_v02",
+	owner: "gree",
+	stem: "libloc_api_v02",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libloc_api_v02.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libloc_ds_api",
+	owner: "gree",
+	stem: "libloc_ds_api",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libloc_ds_api.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_liblowi_client",
+	owner: "gree",
+	stem: "liblowi_client",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/liblowi_client.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_liblowi_wifihal",
+	owner: "gree",
+	stem: "liblowi_wifihal",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/liblowi_wifihal.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_liblqe",
+	owner: "gree",
+	stem: "liblqe",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/liblqe.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmdmdetect",
+	owner: "gree",
+	stem: "libmdmdetect",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmdmdetect.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libmdmdetect.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmdsprpc",
+	owner: "gree",
+	stem: "libmdsprpc",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmdsprpc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libmdsprpc.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmeters",
+	owner: "gree",
+	stem: "libmeters",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libmeters.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmm_qcamera",
+	owner: "gree",
+	stem: "libmm-qcamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmm-qcamera.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_c2d_module",
+	owner: "gree",
+	stem: "libmmcamera2_c2d_module",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_c2d_module.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_cpp_module",
+	owner: "gree",
+	stem: "libmmcamera2_cpp_module",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_cpp_module.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_frame_algorithm",
+	owner: "gree",
+	stem: "libmmcamera2_frame_algorithm",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_frame_algorithm.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_iface_modules",
+	owner: "gree",
+	stem: "libmmcamera2_iface_modules",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_iface_modules.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_imglib_modules",
+	owner: "gree",
+	stem: "libmmcamera2_imglib_modules",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_imglib_modules.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_is",
+	owner: "gree",
+	stem: "libmmcamera2_is",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_is.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_isp_modules",
+	owner: "gree",
+	stem: "libmmcamera2_isp_modules",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_isp_modules.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_mct",
+	owner: "gree",
+	stem: "libmmcamera2_mct",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_mct.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_pp_buf_mgr",
+	owner: "gree",
+	stem: "libmmcamera2_pp_buf_mgr",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_pp_buf_mgr.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_pproc_modules",
+	owner: "gree",
+	stem: "libmmcamera2_pproc_modules",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_pproc_modules.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_q3a_core",
+	owner: "gree",
+	stem: "libmmcamera2_q3a_core",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_q3a_core.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_stats_algorithm",
+	owner: "gree",
+	stem: "libmmcamera2_stats_algorithm",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_stats_algorithm.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_vpe_module",
+	owner: "gree",
+	stem: "libmmcamera2_vpe_module",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_vpe_module.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera2_wnr_module",
+	owner: "gree",
+	stem: "libmmcamera2_wnr_module",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera2_wnr_module.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_dbg",
+	owner: "gree",
+	stem: "libmmcamera_dbg",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_dbg.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_dummyalgo",
+	owner: "gree",
+	stem: "libmmcamera_dummyalgo",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_dummyalgo.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_eebinparse",
+	owner: "gree",
+	stem: "libmmcamera_eebinparse",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_eebinparse.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_eeprom_util",
+	owner: "gree",
+	stem: "libmmcamera_eeprom_util",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_eeprom_util.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_eztune_module",
+	owner: "gree",
+	stem: "libmmcamera_eztune_module",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_eztune_module.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_faceproc",
+	owner: "gree",
+	stem: "libmmcamera_faceproc",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_faceproc.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_hdr_gb_lib",
+	owner: "gree",
+	stem: "libmmcamera_hdr_gb_lib",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_hdr_gb_lib.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_hvx_add_constant",
+	owner: "gree",
+	stem: "libmmcamera_hvx_add_constant",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_hvx_add_constant.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_hvx_grid_sum",
+	owner: "gree",
+	stem: "libmmcamera_hvx_grid_sum",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_hvx_grid_sum.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_hvx_zzHDR",
+	owner: "gree",
+	stem: "libmmcamera_hvx_zzHDR",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_hvx_zzHDR.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_imglib",
+	owner: "gree",
+	stem: "libmmcamera_imglib",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_imglib.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_imglib_faceproc_adspstub",
+	owner: "gree",
+	stem: "libmmcamera_imglib_faceproc_adspstub",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_imglib_faceproc_adspstub.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_abf47",
+	owner: "gree",
+	stem: "libmmcamera_isp_abf47",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_abf47.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_aec_bg_stats47",
+	owner: "gree",
+	stem: "libmmcamera_isp_aec_bg_stats47",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_aec_bg_stats47.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_bf_stats47",
+	owner: "gree",
+	stem: "libmmcamera_isp_bf_stats47",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_bf_stats47.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_bg_stats46",
+	owner: "gree",
+	stem: "libmmcamera_isp_bg_stats46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_bg_stats46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_bhist_stats44",
+	owner: "gree",
+	stem: "libmmcamera_isp_bhist_stats44",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_bhist_stats44.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_black_level47",
+	owner: "gree",
+	stem: "libmmcamera_isp_black_level47",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_black_level47.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_bpc47",
+	owner: "gree",
+	stem: "libmmcamera_isp_bpc47",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_bpc47.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_cac47",
+	owner: "gree",
+	stem: "libmmcamera_isp_cac47",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_cac47.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_chroma_enhan40",
+	owner: "gree",
+	stem: "libmmcamera_isp_chroma_enhan40",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_chroma_enhan40.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_chroma_suppress40",
+	owner: "gree",
+	stem: "libmmcamera_isp_chroma_suppress40",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_chroma_suppress40.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_clamp_encoder40",
+	owner: "gree",
+	stem: "libmmcamera_isp_clamp_encoder40",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_clamp_encoder40.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_clamp_video40",
+	owner: "gree",
+	stem: "libmmcamera_isp_clamp_video40",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_clamp_video40.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_clamp_viewfinder40",
+	owner: "gree",
+	stem: "libmmcamera_isp_clamp_viewfinder40",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_clamp_viewfinder40.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_color_correct46",
+	owner: "gree",
+	stem: "libmmcamera_isp_color_correct46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_color_correct46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_color_xform_encoder46",
+	owner: "gree",
+	stem: "libmmcamera_isp_color_xform_encoder46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_color_xform_encoder46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_color_xform_video46",
+	owner: "gree",
+	stem: "libmmcamera_isp_color_xform_video46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_color_xform_video46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_color_xform_viewfinder46",
+	owner: "gree",
+	stem: "libmmcamera_isp_color_xform_viewfinder46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_color_xform_viewfinder46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_cs_stats46",
+	owner: "gree",
+	stem: "libmmcamera_isp_cs_stats46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_cs_stats46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_demosaic47",
+	owner: "gree",
+	stem: "libmmcamera_isp_demosaic47",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_demosaic47.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_demux40",
+	owner: "gree",
+	stem: "libmmcamera_isp_demux40",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_demux40.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_fovcrop_encoder46",
+	owner: "gree",
+	stem: "libmmcamera_isp_fovcrop_encoder46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_fovcrop_encoder46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_fovcrop_video46",
+	owner: "gree",
+	stem: "libmmcamera_isp_fovcrop_video46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_fovcrop_video46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_fovcrop_viewfinder46",
+	owner: "gree",
+	stem: "libmmcamera_isp_fovcrop_viewfinder46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_fovcrop_viewfinder46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_gamma44",
+	owner: "gree",
+	stem: "libmmcamera_isp_gamma44",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_gamma44.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_gic46",
+	owner: "gree",
+	stem: "libmmcamera_isp_gic46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_gic46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_gtm46",
+	owner: "gree",
+	stem: "libmmcamera_isp_gtm46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_gtm46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_hdr46",
+	owner: "gree",
+	stem: "libmmcamera_isp_hdr46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_hdr46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_hdr_be_stats46",
+	owner: "gree",
+	stem: "libmmcamera_isp_hdr_be_stats46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_hdr_be_stats46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_ihist_stats46",
+	owner: "gree",
+	stem: "libmmcamera_isp_ihist_stats46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_ihist_stats46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_linearization40",
+	owner: "gree",
+	stem: "libmmcamera_isp_linearization40",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_linearization40.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_ltm47",
+	owner: "gree",
+	stem: "libmmcamera_isp_ltm47",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_ltm47.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_mce40",
+	owner: "gree",
+	stem: "libmmcamera_isp_mce40",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_mce40.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_mesh_rolloff44",
+	owner: "gree",
+	stem: "libmmcamera_isp_mesh_rolloff44",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_mesh_rolloff44.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_pedestal_correct46",
+	owner: "gree",
+	stem: "libmmcamera_isp_pedestal_correct46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_pedestal_correct46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_rs_stats46",
+	owner: "gree",
+	stem: "libmmcamera_isp_rs_stats46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_rs_stats46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_scaler_encoder46",
+	owner: "gree",
+	stem: "libmmcamera_isp_scaler_encoder46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_scaler_encoder46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_scaler_video46",
+	owner: "gree",
+	stem: "libmmcamera_isp_scaler_video46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_scaler_video46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_scaler_viewfinder46",
+	owner: "gree",
+	stem: "libmmcamera_isp_scaler_viewfinder46",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_scaler_viewfinder46.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_sce40",
+	owner: "gree",
+	stem: "libmmcamera_isp_sce40",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_sce40.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_snr47",
+	owner: "gree",
+	stem: "libmmcamera_isp_snr47",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_snr47.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_isp_sub_module",
+	owner: "gree",
+	stem: "libmmcamera_isp_sub_module",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_isp_sub_module.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_pdaf",
+	owner: "gree",
+	stem: "libmmcamera_pdaf",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_pdaf.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_pdafcamif",
+	owner: "gree",
+	stem: "libmmcamera_pdafcamif",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_pdafcamif.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_ppbase_module",
+	owner: "gree",
+	stem: "libmmcamera_ppbase_module",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_ppbase_module.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_thread_services",
+	owner: "gree",
+	stem: "libmmcamera_thread_services",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_thread_services.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_tintless_algo",
+	owner: "gree",
+	stem: "libmmcamera_tintless_algo",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_tintless_algo.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_tintless_bg_pca_algo",
+	owner: "gree",
+	stem: "libmmcamera_tintless_bg_pca_algo",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_tintless_bg_pca_algo.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_tuning",
+	owner: "gree",
+	stem: "libmmcamera_tuning",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_tuning.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_tuning_lookup",
+	owner: "gree",
+	stem: "libmmcamera_tuning_lookup",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_tuning_lookup.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmcamera_vpu_module",
+	owner: "gree",
+	stem: "libmmcamera_vpu_module",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmcamera_vpu_module.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmjpeg",
+	owner: "gree",
+	stem: "libmmjpeg",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmjpeg.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmosal_proprietary",
+	owner: "gree",
+	stem: "libmmosal_proprietary",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmosal_proprietary.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmqjpeg_codec",
+	owner: "gree",
+	stem: "libmmqjpeg_codec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmqjpeg_codec.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libmmqjpegdma",
+	owner: "gree",
+	stem: "libmmqjpegdma",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libmmqjpegdma.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libnetmgr",
+	owner: "gree",
+	stem: "libnetmgr",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libnetmgr.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libperfgluelayer",
+	owner: "gree",
+	stem: "libperfgluelayer",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libperfgluelayer.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libperfgluelayer.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libperipheral_client",
+	owner: "gree",
+	stem: "libperipheral_client",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libperipheral_client.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqcci_legacy",
+	owner: "gree",
+	stem: "libqcci_legacy",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqcci_legacy.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqcci_legacy.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqcmaputils",
+	owner: "gree",
+	stem: "libqcmaputils",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqcmaputils.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqdi",
+	owner: "gree",
+	stem: "libqdi",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqdi.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqdi.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqdp",
+	owner: "gree",
+	stem: "libqdp",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqdp.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqdp.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqisl",
+	owner: "gree",
+	stem: "libqisl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqisl.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqmi",
+	owner: "gree",
+	stem: "libqmi",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqmi.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqmi.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqmi_cci",
+	owner: "gree",
+	stem: "libqmi_cci",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqmi_cci.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqmi_cci.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqmi_client_helper",
+	owner: "gree",
+	stem: "libqmi_client_helper",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqmi_client_helper.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqmi_client_helper.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqmi_client_qmux",
+	owner: "gree",
+	stem: "libqmi_client_qmux",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqmi_client_qmux.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqmi_client_qmux.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqmi_common_so",
+	owner: "gree",
+	stem: "libqmi_common_so",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqmi_common_so.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqmi_common_so.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqmi_csi",
+	owner: "gree",
+	stem: "libqmi_csi",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqmi_csi.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqmi_csi.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqmi_encdec",
+	owner: "gree",
+	stem: "libqmi_encdec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqmi_encdec.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqmi_encdec.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqminvapi",
+	owner: "gree",
+	stem: "libqminvapi",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqminvapi.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqmiservices",
+	owner: "gree",
+	stem: "libqmiservices",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqmiservices.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqmiservices.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqomx_jpegdec",
+	owner: "gree",
+	stem: "libqomx_jpegdec",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqomx_jpegdec.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqomx_jpegenc",
+	owner: "gree",
+	stem: "libqomx_jpegenc",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqomx_jpegenc.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqomx_jpegenc_pipe",
+	owner: "gree",
+	stem: "libqomx_jpegenc_pipe",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqomx_jpegenc_pipe.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqrtr",
+	owner: "gree",
+	stem: "libqrtr",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqrtr.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqsocket",
+	owner: "gree",
+	stem: "libqsocket",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqsocket.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqti_perfd_client",
+	owner: "gree",
+	stem: "libqti-perfd-client",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqti-perfd-client.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqti-perfd-client.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqti_perfd",
+	owner: "gree",
+	stem: "libqti-perfd",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqti-perfd.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqti-perfd.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqti_util",
+	owner: "gree",
+	stem: "libqti-util",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqti-util.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqti-util.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqtigef",
+	owner: "gree",
+	stem: "libqtigef",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libqtigef.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqtigef.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libreffeature",
+	owner: "gree",
+	stem: "libreffeature",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libreffeature.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libril_qc_ltedirectdisc",
+	owner: "gree",
+	stem: "libril-qc-ltedirectdisc",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libril-qc-ltedirectdisc.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libril_qc_qmi_1",
+	owner: "gree",
+	stem: "libril-qc-qmi-1",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libril-qc-qmi-1.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libril_qc_radioconfig",
+	owner: "gree",
+	stem: "libril-qc-radioconfig",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libril-qc-radioconfig.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libril_qcril_hook_oem",
+	owner: "gree",
+	stem: "libril-qcril-hook-oem",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libril-qcril-hook-oem.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_librilqmiservices",
+	owner: "gree",
+	stem: "librilqmiservices",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/librilqmiservices.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_librpmb",
+	owner: "gree",
+	stem: "librpmb",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/librpmb.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_librs_adreno",
+	owner: "gree",
+	stem: "librs_adreno",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/librs_adreno.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/librs_adreno.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_librs_adreno_sha1",
+	owner: "gree",
+	stem: "librs_adreno_sha1",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/librs_adreno_sha1.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/librs_adreno_sha1.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libscalar",
+	owner: "gree",
+	stem: "libscalar",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libscalar.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libscalar.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libsdm_color",
+	owner: "gree",
+	stem: "libsdm-color",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsdm-color.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsdm-color.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libsdm_diag",
+	owner: "gree",
+	stem: "libsdm-diag",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsdm-diag.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsdm-diag.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libsdmextension",
+	owner: "gree",
+	stem: "libsdmextension",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsdmextension.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsdmextension.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libsensor1",
+	owner: "gree",
+	stem: "libsensor1",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsensor1.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libsensor_reg",
+	owner: "gree",
+	stem: "libsensor_reg",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsensor_reg.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libsettings",
+	owner: "gree",
+	stem: "libsettings",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsettings.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libsmemlog",
+	owner: "gree",
+	stem: "libsmemlog",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsmemlog.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsmemlog.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libsmwrapper",
+	owner: "gree",
+	stem: "libsmwrapper",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libsmwrapper.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libssd",
+	owner: "gree",
+	stem: "libssd",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libssd.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libsystem_health_mon",
+	owner: "gree",
+	stem: "libsystem_health_mon",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libsystem_health_mon.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libthermalioctl",
+	owner: "gree",
+	stem: "libthermalioctl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libthermalioctl.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libtime_genoff",
+	owner: "gree",
+	stem: "libtime_genoff",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libtime_genoff.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libtinyxml2_1",
+	owner: "gree",
+	stem: "libtinyxml2_1",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libtinyxml2_1.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libtinyxml2_1.so"],
+		},
+	},
+	compile_multilib: "both",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libulp2",
+	owner: "gree",
+	stem: "libulp2",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libulp2.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libvpplibrary",
+	owner: "gree",
+	stem: "libvpplibrary",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libvpplibrary.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libvqzip",
+	owner: "gree",
+	stem: "libvqzip",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libvqzip.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libwfdcommonutils_proprietary",
+	owner: "gree",
+	stem: "libwfdcommonutils_proprietary",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libwfdcommonutils_proprietary.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libwfdhaldsmanager",
+	owner: "gree",
+	stem: "libwfdhaldsmanager",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libwfdhaldsmanager.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libwfdhdcpcp",
+	owner: "gree",
+	stem: "libwfdhdcpcp",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libwfdhdcpcp.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libwfdmmservice",
+	owner: "gree",
+	stem: "libwfdmmservice",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libwfdmmservice.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libwfdmodulehdcpsession",
+	owner: "gree",
+	stem: "libwfdmodulehdcpsession",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libwfdmodulehdcpsession.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libwms",
+	owner: "gree",
+	stem: "libwms",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libwms.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libwqe",
+	owner: "gree",
+	stem: "libwqe",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libwqe.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libwvhidl",
+	owner: "gree",
+	stem: "libwvhidl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libwvhidl.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libxml",
+	owner: "gree",
+	stem: "libxml",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libxml.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libxtadapter",
+	owner: "gree",
+	stem: "libxtadapter",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libxtadapter.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libxtwifi_ulp_adaptor",
+	owner: "gree",
+	stem: "libxtwifi_ulp_adaptor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libxtwifi_ulp_adaptor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_sensors_ssc",
+	owner: "gree",
+	stem: "sensors.ssc",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/sensors.ssc.so"],
+		},
+	},
+	compile_multilib: "32",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_display_color_1_0",
+	owner: "gree",
+	stem: "vendor.display.color@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.display.color@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_display_color_1_1",
+	owner: "gree",
+	stem: "vendor.display.color@1.1",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.display.color@1.1.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_display_color_1_2",
+	owner: "gree",
+	stem: "vendor.display.color@1.2",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.display.color@1.2.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_display_postproc_1_0",
+	owner: "gree",
+	stem: "vendor.display.postproc@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.display.postproc@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_data_factory_1_0",
+	owner: "gree",
+	stem: "vendor.qti.data.factory@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.data.factory@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_data_factory_2_0",
+	owner: "gree",
+	stem: "vendor.qti.data.factory@2.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.data.factory@2.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_gnss_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.gnss@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.gnss@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_alarm_1_0",
+	owner: "gree",
+	stem: "vendor.qti.hardware.alarm@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.alarm@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_cacert_1_0",
+	owner: "gree",
+	stem: "vendor.qti.hardware.cacert@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.cacert@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_data_cne_internal_api_1_0",
+	owner: "gree",
+	stem: "vendor.qti.hardware.data.cne.internal.api@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.data.cne.internal.api@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_data_cne_internal_constants_1_0",
+	owner: "gree",
+	stem: "vendor.qti.hardware.data.cne.internal.constants@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.data.cne.internal.constants@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_data_cne_internal_server_1_0",
+	owner: "gree",
+	stem: "vendor.qti.hardware.data.cne.internal.server@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.data.cne.internal.server@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_data_connection_1_0",
+	owner: "gree",
+	stem: "vendor.qti.hardware.data.connection@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.data.connection@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_data_connection_1_1",
+	owner: "gree",
+	stem: "vendor.qti.hardware.data.connection@1.1",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.data.connection@1.1.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_data_dynamicdds_1_0",
+	owner: "gree",
+	stem: "vendor.qti.hardware.data.dynamicdds@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.data.dynamicdds@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_data_iwlan_1_0",
+	owner: "gree",
+	stem: "vendor.qti.hardware.data.iwlan@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.data.iwlan@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_data_latency_1_0",
+	owner: "gree",
+	stem: "vendor.qti.hardware.data.latency@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.data.latency@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_data_qmi_1_0",
+	owner: "gree",
+	stem: "vendor.qti.hardware.data.qmi@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.data.qmi@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_fm_1_0",
+	owner: "gree",
+	stem: "vendor.qti.hardware.fm@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.fm@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_fm_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.hardware.fm@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.fm@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_radio_am_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.hardware.radio.am@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.radio.am@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_radio_atcmdfwd_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.hardware.radio.atcmdfwd@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.radio.atcmdfwd@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_radio_ims_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.hardware.radio.ims@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.radio.ims@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_radio_lpa_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.hardware.radio.lpa@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.radio.lpa@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_radio_qcrilhook_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.hardware.radio.qcrilhook@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.radio.qcrilhook@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_radio_qtiradio_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.hardware.radio.qtiradio@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.radio.qtiradio@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_radio_uim_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.hardware.radio.uim@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.radio.uim@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_radio_uim_remote_client_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.hardware.radio.uim_remote_client@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.radio.uim_remote_client@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_hardware_radio_uim_remote_server_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.hardware.radio.uim_remote_server@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.radio.uim_remote_server@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_ims_rcsconfig_1_0",
+	owner: "gree",
+	stem: "vendor.qti.ims.rcsconfig@1.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.ims.rcsconfig@1.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_imsrtpservice_1_0_service_Impl",
+	owner: "gree",
+	stem: "vendor.qti.imsrtpservice@1.0-service-Impl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.imsrtpservice@1.0-service-Impl.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_imsrtpservice_1_0_vendor",
+	owner: "gree",
+	stem: "vendor.qti.imsrtpservice@1.0_vendor",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.imsrtpservice@1.0_vendor.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_vendor_qti_latency_2_0",
+	owner: "gree",
+	stem: "vendor.qti.latency@2.0",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.qti.latency@2.0.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_egl_eglSubDriverAndroid",
+	owner: "gree",
+	stem: "eglSubDriverAndroid",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/egl/eglSubDriverAndroid.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/egl/eglSubDriverAndroid.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "egl",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_egl_libEGL_adreno",
+	owner: "gree",
+	stem: "libEGL_adreno",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/egl/libEGL_adreno.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/egl/libEGL_adreno.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "egl",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_egl_libGLESv1_CM_adreno",
+	owner: "gree",
+	stem: "libGLESv1_CM_adreno",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/egl/libGLESv1_CM_adreno.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/egl/libGLESv1_CM_adreno.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "egl",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_egl_libGLESv2_adreno",
+	owner: "gree",
+	stem: "libGLESv2_adreno",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/egl/libGLESv2_adreno.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/egl/libGLESv2_adreno.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "egl",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_egl_libQTapGLES",
+	owner: "gree",
+	stem: "libQTapGLES",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/egl/libQTapGLES.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/egl/libQTapGLES.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "egl",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_egl_libq3dtools_adreno",
+	owner: "gree",
+	stem: "libq3dtools_adreno",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/egl/libq3dtools_adreno.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/egl/libq3dtools_adreno.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "egl",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_egl_libq3dtools_esx",
+	owner: "gree",
+	stem: "libq3dtools_esx",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/egl/libq3dtools_esx.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/egl/libq3dtools_esx.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "egl",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_hw_activity_recognition_msm8996",
+	owner: "gree",
+	stem: "activity_recognition.msm8996",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/activity_recognition.msm8996.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/activity_recognition.msm8996.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "hw",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_hw_android_hardware_bluetooth_1_0_impl_qti",
+	owner: "gree",
+	stem: "android.hardware.bluetooth@1.0-impl-qti",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so"],
+		},
+	},
+	compile_multilib: "64",
+	relative_install_path: "hw",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_hw_com_qualcomm_qti_ant_1_0_impl",
+	owner: "gree",
+	stem: "com.qualcomm.qti.ant@1.0-impl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/com.qualcomm.qti.ant@1.0-impl.so"],
+		},
+	},
+	compile_multilib: "64",
+	relative_install_path: "hw",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_hw_gatekeeper_msm8996",
+	owner: "gree",
+	stem: "gatekeeper.msm8996",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/gatekeeper.msm8996.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/gatekeeper.msm8996.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "hw",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_hw_keystore_msm8996",
+	owner: "gree",
+	stem: "keystore.msm8996",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/keystore.msm8996.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/keystore.msm8996.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "hw",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_hw_sound_trigger_primary_msm8996",
+	owner: "gree",
+	stem: "sound_trigger.primary.msm8996",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/sound_trigger.primary.msm8996.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/sound_trigger.primary.msm8996.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "hw",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_hw_vendor_qti_hardware_alarm_1_0_impl",
+	owner: "gree",
+	stem: "vendor.qti.hardware.alarm@1.0-impl",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/vendor.qti.hardware.alarm@1.0-impl.so"],
+		},
+	},
+	compile_multilib: "64",
+	relative_install_path: "hw",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_hw_vulkan_msm8996",
+	owner: "gree",
+	stem: "vulkan.msm8996",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/hw/vulkan.msm8996.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/hw/vulkan.msm8996.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "hw",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libadsp_fd_skel",
+	owner: "gree",
+	stem: "libadsp_fd_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libadsp_fd_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libadsp_hvx_add_constant",
+	owner: "gree",
+	stem: "libadsp_hvx_add_constant",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libadsp_hvx_add_constant.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libadsp_hvx_skel",
+	owner: "gree",
+	stem: "libadsp_hvx_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libadsp_hvx_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libadsp_hvx_stats",
+	owner: "gree",
+	stem: "libadsp_hvx_stats",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libadsp_hvx_stats.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libadsp_hvx_zzhdr_BGGR",
+	owner: "gree",
+	stem: "libadsp_hvx_zzhdr_BGGR",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libadsp_hvx_zzhdr_BGGR.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libadsp_hvx_zzhdr_RGGB",
+	owner: "gree",
+	stem: "libadsp_hvx_zzhdr_RGGB",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libadsp_hvx_zzhdr_RGGB.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libapps_mem_heap",
+	owner: "gree",
+	stem: "libapps_mem_heap",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libapps_mem_heap.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libdspCV_skel",
+	owner: "gree",
+	stem: "libdspCV_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libdspCV_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libexternal_dog_skel",
+	owner: "gree",
+	stem: "libexternal_dog_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libexternal_dog_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libfastcvadsp",
+	owner: "gree",
+	stem: "libfastcvadsp",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libfastcvadsp.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libfastcvadsp_skel",
+	owner: "gree",
+	stem: "libfastcvadsp_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libfastcvadsp_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libobjectMattingApp_skel",
+	owner: "gree",
+	stem: "libobjectMattingApp_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libobjectMattingApp_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libscveBlobDescriptor_skel",
+	owner: "gree",
+	stem: "libscveBlobDescriptor_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libscveBlobDescriptor_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libscveCleverCapture_skel",
+	owner: "gree",
+	stem: "libscveCleverCapture_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libscveCleverCapture_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libscveObjectSegmentation_skel",
+	owner: "gree",
+	stem: "libscveObjectSegmentation_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libscveObjectSegmentation_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libscveT2T_skel",
+	owner: "gree",
+	stem: "libscveT2T_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libscveT2T_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libscveTextReco_skel",
+	owner: "gree",
+	stem: "libscveTextReco_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libscveTextReco_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libvpp_frc",
+	owner: "gree",
+	stem: "libvpp_frc",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libvpp_frc.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_libvpp_svc_skel",
+	owner: "gree",
+	stem: "libvpp_svc_skel",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/libvpp_svc_skel.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_rfsa_adsp_us_syncproximity",
+	owner: "gree",
+	stem: "us-syncproximity",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/rfsa/adsp/us-syncproximity.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "rfsa/adsp",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_sensors_qcci_libqmi_cci",
+	owner: "gree",
+	stem: "libqmi_cci",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/sensors_qcci/libqmi_cci.so"],
+		},
+	},
+	compile_multilib: "64",
+	relative_install_path: "sensors_qcci",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_soundfx_libasphere",
+	owner: "gree",
+	stem: "libasphere",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/soundfx/libasphere.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/soundfx/libasphere.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "soundfx",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_soundfx_libdirac",
+	owner: "gree",
+	stem: "libdirac",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/soundfx/libdirac.so"],
+		},
+	},
+	compile_multilib: "32",
+	relative_install_path: "soundfx",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_soundfx_libqcbassboost",
+	owner: "gree",
+	stem: "libqcbassboost",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/soundfx/libqcbassboost.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/soundfx/libqcbassboost.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "soundfx",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_soundfx_libqcreverb",
+	owner: "gree",
+	stem: "libqcreverb",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/soundfx/libqcreverb.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/soundfx/libqcreverb.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "soundfx",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_soundfx_libqcvirt",
+	owner: "gree",
+	stem: "libqcvirt",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/soundfx/libqcvirt.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/soundfx/libqcvirt.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "soundfx",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_soundfx_libshoebox",
+	owner: "gree",
+	stem: "libshoebox",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/soundfx/libshoebox.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/soundfx/libshoebox.so"],
+		},
+	},
+	compile_multilib: "both",
+	relative_install_path: "soundfx",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
