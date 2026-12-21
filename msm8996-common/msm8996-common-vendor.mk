@@ -188,7 +188,12 @@ PRODUCT_PACKAGES += \
     libwfduibcsrc \
     libwfduibcsrcinterface
 
-PRODUCT_PACKAGES += \
+# G0345D has its own stock mm-camera/JPE blob stack; allow it to opt out of the
+# legacy camera prebuilt packages inherited from msm8996-common.
+# Legacy g0215d/g0245d mm-camera/JPE prebuilts were moved from Soong modules
+# to PRODUCT_COPY_FILES so G0345D (which ships its own stock camera stack) can
+# opt out without conflicting with Soong install rules.
+COMMON_GREE_VEND_PACKAGES := \
     gree_prod_libaptXHD_encoder \
     gree_prod_libaptX_encoder \
     gree_sext_com_qualcomm_qti_dpm_api_1_0 \
@@ -291,9 +296,6 @@ PRODUCT_PACKAGES += \
     gree_vend_libidl \
     gree_vend_libizat_client_api \
     gree_vend_libizat_core \
-    gree_vend_libjpegdhw \
-    gree_vend_libjpegdmahw \
-    gree_vend_libjpegehw \
     gree_vend_liblbs_core \
     gree_vend_liblearningmodule \
     gree_vend_libllvm_glnext \
@@ -307,86 +309,11 @@ PRODUCT_PACKAGES += \
     gree_vend_libmdsprpc \
     gree_vend_libmeters \
     gree_vend_libmm_qcamera \
-    gree_vend_libmmcamera2_c2d_module \
-    gree_vend_libmmcamera2_cpp_module \
-    gree_vend_libmmcamera2_frame_algorithm \
-    gree_vend_libmmcamera2_iface_modules \
-    gree_vend_libmmcamera2_imglib_modules \
-    gree_vend_libmmcamera2_is \
-    gree_vend_libmmcamera2_isp_modules \
-    gree_vend_libmmcamera2_mct \
-    gree_vend_libmmcamera2_pp_buf_mgr \
-    gree_vend_libmmcamera2_pproc_modules \
-    gree_vend_libmmcamera2_q3a_core \
-    gree_vend_libmmcamera2_stats_algorithm \
     gree_vend_libmmcamera2_vpe_module \
     gree_vend_libmmcamera2_wnr_module \
-    gree_vend_libmmcamera_dbg \
-    gree_vend_libmmcamera_dummyalgo \
-    gree_vend_libmmcamera_eebinparse \
-    gree_vend_libmmcamera_eeprom_util \
-    gree_vend_libmmcamera_eztune_module \
     gree_vend_libmmcamera_faceproc \
-    gree_vend_libmmcamera_hdr_gb_lib \
-    gree_vend_libmmcamera_hvx_add_constant \
-    gree_vend_libmmcamera_hvx_grid_sum \
-    gree_vend_libmmcamera_hvx_zzHDR \
-    gree_vend_libmmcamera_imglib \
-    gree_vend_libmmcamera_imglib_faceproc_adspstub \
-    gree_vend_libmmcamera_isp_abf47 \
-    gree_vend_libmmcamera_isp_aec_bg_stats47 \
-    gree_vend_libmmcamera_isp_bf_stats47 \
-    gree_vend_libmmcamera_isp_bg_stats46 \
-    gree_vend_libmmcamera_isp_bhist_stats44 \
-    gree_vend_libmmcamera_isp_black_level47 \
-    gree_vend_libmmcamera_isp_bpc47 \
-    gree_vend_libmmcamera_isp_cac47 \
-    gree_vend_libmmcamera_isp_chroma_enhan40 \
-    gree_vend_libmmcamera_isp_chroma_suppress40 \
-    gree_vend_libmmcamera_isp_clamp_encoder40 \
-    gree_vend_libmmcamera_isp_clamp_video40 \
-    gree_vend_libmmcamera_isp_clamp_viewfinder40 \
-    gree_vend_libmmcamera_isp_color_correct46 \
-    gree_vend_libmmcamera_isp_color_xform_encoder46 \
-    gree_vend_libmmcamera_isp_color_xform_video46 \
-    gree_vend_libmmcamera_isp_color_xform_viewfinder46 \
-    gree_vend_libmmcamera_isp_cs_stats46 \
-    gree_vend_libmmcamera_isp_demosaic47 \
-    gree_vend_libmmcamera_isp_demux40 \
-    gree_vend_libmmcamera_isp_fovcrop_encoder46 \
-    gree_vend_libmmcamera_isp_fovcrop_video46 \
-    gree_vend_libmmcamera_isp_fovcrop_viewfinder46 \
-    gree_vend_libmmcamera_isp_gamma44 \
-    gree_vend_libmmcamera_isp_gic46 \
-    gree_vend_libmmcamera_isp_gtm46 \
-    gree_vend_libmmcamera_isp_hdr46 \
-    gree_vend_libmmcamera_isp_hdr_be_stats46 \
-    gree_vend_libmmcamera_isp_ihist_stats46 \
-    gree_vend_libmmcamera_isp_linearization40 \
-    gree_vend_libmmcamera_isp_ltm47 \
-    gree_vend_libmmcamera_isp_mce40 \
-    gree_vend_libmmcamera_isp_mesh_rolloff44 \
-    gree_vend_libmmcamera_isp_pedestal_correct46 \
-    gree_vend_libmmcamera_isp_rs_stats46 \
-    gree_vend_libmmcamera_isp_scaler_encoder46 \
-    gree_vend_libmmcamera_isp_scaler_video46 \
-    gree_vend_libmmcamera_isp_scaler_viewfinder46 \
-    gree_vend_libmmcamera_isp_sce40 \
-    gree_vend_libmmcamera_isp_snr47 \
-    gree_vend_libmmcamera_isp_sub_module \
-    gree_vend_libmmcamera_pdaf \
-    gree_vend_libmmcamera_pdafcamif \
-    gree_vend_libmmcamera_ppbase_module \
-    gree_vend_libmmcamera_thread_services \
-    gree_vend_libmmcamera_tintless_algo \
-    gree_vend_libmmcamera_tintless_bg_pca_algo \
-    gree_vend_libmmcamera_tuning \
-    gree_vend_libmmcamera_tuning_lookup \
     gree_vend_libmmcamera_vpu_module \
-    gree_vend_libmmjpeg \
     gree_vend_libmmosal_proprietary \
-    gree_vend_libmmqjpeg_codec \
-    gree_vend_libmmqjpegdma \
     gree_vend_libnetmgr \
     gree_vend_libperfgluelayer \
     gree_vend_libperipheral_client \
@@ -404,9 +331,6 @@ PRODUCT_PACKAGES += \
     gree_vend_libqmi_encdec \
     gree_vend_libqminvapi \
     gree_vend_libqmiservices \
-    gree_vend_libqomx_jpegdec \
-    gree_vend_libqomx_jpegenc \
-    gree_vend_libqomx_jpegenc_pipe \
     gree_vend_libqrtr \
     gree_vend_libqsocket \
     gree_vend_libqti_perfd_client \
@@ -426,7 +350,6 @@ PRODUCT_PACKAGES += \
     gree_vend_libsdm_color \
     gree_vend_libsdm_diag \
     gree_vend_libsdmextension \
-    gree_vend_libsensor1 \
     gree_vend_libsensor_reg \
     gree_vend_libsettings \
     gree_vend_libsmemlog \
@@ -526,3 +449,91 @@ PRODUCT_PACKAGES += \
     gree_vend_soundfx_libqcreverb \
     gree_vend_soundfx_libqcvirt \
     gree_vend_soundfx_libshoebox
+
+PRODUCT_PACKAGES += $(COMMON_GREE_VEND_PACKAGES)
+
+ifndef GREE_G0345D_CAMERA_STACK
+PRODUCT_COPY_FILES += \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libjpegdhw.so:$(TARGET_COPY_OUT_VENDOR)/lib/libjpegdhw.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libjpegdmahw.so:$(TARGET_COPY_OUT_VENDOR)/lib/libjpegdmahw.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libjpegehw.so:$(TARGET_COPY_OUT_VENDOR)/lib/libjpegehw.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_c2d_module.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_c2d_module.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_cpp_module.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_cpp_module.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_frame_algorithm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_frame_algorithm.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_iface_modules.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_iface_modules.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_imglib_modules.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_imglib_modules.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_is.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_is.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_isp_modules.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_isp_modules.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_mct.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_mct.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_pp_buf_mgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_pp_buf_mgr.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_pproc_modules.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_pproc_modules.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_q3a_core.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_q3a_core.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera2_stats_algorithm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_stats_algorithm.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_dbg.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_dbg.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_dummyalgo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_dummyalgo.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_eebinparse.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_eebinparse.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_eeprom_util.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_eeprom_util.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_eztune_module.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_eztune_module.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_hdr_gb_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_hdr_gb_lib.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_hvx_add_constant.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_hvx_add_constant.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_hvx_grid_sum.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_hvx_grid_sum.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_hvx_zzHDR.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_hvx_zzHDR.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_imglib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_imglib.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_imglib_faceproc_adspstub.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_imglib_faceproc_adspstub.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_abf47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_abf47.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_aec_bg_stats47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_aec_bg_stats47.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_bf_stats47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_bf_stats47.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_bg_stats46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_bg_stats46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_bhist_stats44.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_bhist_stats44.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_black_level47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_black_level47.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_bpc47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_bpc47.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_cac47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_cac47.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_chroma_enhan40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_chroma_enhan40.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_chroma_suppress40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_chroma_suppress40.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_clamp_encoder40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_clamp_encoder40.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_clamp_video40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_clamp_video40.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_clamp_viewfinder40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_clamp_viewfinder40.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_color_correct46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_color_correct46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_color_xform_encoder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_color_xform_encoder46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_color_xform_video46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_color_xform_video46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_color_xform_viewfinder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_color_xform_viewfinder46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_cs_stats46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_cs_stats46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_demosaic47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_demosaic47.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_demux40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_demux40.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_fovcrop_encoder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_fovcrop_encoder46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_fovcrop_video46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_fovcrop_video46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_fovcrop_viewfinder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_fovcrop_viewfinder46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_gamma44.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_gamma44.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_gic46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_gic46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_gtm46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_gtm46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_hdr46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_hdr46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_hdr_be_stats46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_hdr_be_stats46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_ihist_stats46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_ihist_stats46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_linearization40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_linearization40.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_ltm47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_ltm47.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_mce40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_mce40.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_mesh_rolloff44.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_mesh_rolloff44.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_pedestal_correct46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_pedestal_correct46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_rs_stats46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_rs_stats46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_scaler_encoder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_scaler_encoder46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_scaler_video46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_scaler_video46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_scaler_viewfinder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_scaler_viewfinder46.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_sce40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_sce40.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_snr47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_snr47.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_isp_sub_module.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_sub_module.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_pdaf.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_pdaf.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_pdafcamif.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_pdafcamif.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_ppbase_module.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_ppbase_module.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_thread_services.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_thread_services.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_tintless_algo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_tintless_algo.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_tintless_bg_pca_algo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_tintless_bg_pca_algo.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_tuning.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmcamera_tuning_lookup.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_tuning_lookup.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmjpeg.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmjpeg.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmqjpeg_codec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmqjpeg_codec.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libmmqjpegdma.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmqjpegdma.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libqomx_jpegdec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libqomx_jpegdec.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libqomx_jpegenc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libqomx_jpegenc.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libqomx_jpegenc_pipe.so:$(TARGET_COPY_OUT_VENDOR)/lib/libqomx_jpegenc_pipe.so \
+    vendor/gree/msm8996-common/proprietary/vendor/lib/libsensor1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsensor1.so
+endif

@@ -5,6 +5,7 @@
 soong_namespace {
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libantradio",
 	owner: "gree",
@@ -23,6 +24,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "libthermalclient",
@@ -44,6 +46,7 @@ cc_prebuilt_library_shared {
 	soc_specific: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libsdm-disp-vndapis",
 	owner: "gree",
@@ -61,6 +64,7 @@ cc_prebuilt_library_shared {
 	soc_specific: true,
 }
 
+
 android_app_import {
 	name: "WfdService",
 	owner: "gree",
@@ -71,6 +75,7 @@ android_app_import {
 	},
 	privileged: true,
 }
+
 
 android_app_import {
 	name: "CneApp",
@@ -83,6 +88,7 @@ android_app_import {
 	soc_specific: true,
 }
 
+
 android_app_import {
 	name: "IWlanService",
 	owner: "gree",
@@ -93,6 +99,7 @@ android_app_import {
 	},
 	soc_specific: true,
 }
+
 
 android_app_import {
 	name: "PowerOffAlarm",
@@ -105,6 +112,7 @@ android_app_import {
 	soc_specific: true,
 }
 
+
 android_app_import {
 	name: "TimeService",
 	owner: "gree",
@@ -115,6 +123,7 @@ android_app_import {
 	},
 	soc_specific: true,
 }
+
 
 android_app_import {
 	name: "QtiTelephonyService",
@@ -127,6 +136,7 @@ android_app_import {
 	system_ext_specific: true,
 }
 
+
 android_app_import {
 	name: "uceShimService",
 	owner: "gree",
@@ -137,6 +147,7 @@ android_app_import {
 	},
 	system_ext_specific: true,
 }
+
 
 android_app_import {
 	name: "qcrilmsgtunnel",
@@ -150,6 +161,7 @@ android_app_import {
 	system_ext_specific: true,
 }
 
+
 android_app_import {
 	name: "dpmserviceapp",
 	owner: "gree",
@@ -161,6 +173,7 @@ android_app_import {
 	privileged: true,
 	system_ext_specific: true,
 }
+
 
 android_app_import {
 	name: "ims",
@@ -174,11 +187,13 @@ android_app_import {
 	system_ext_specific: true,
 }
 
+
 dex_import {
 	name: "WfdCommon",
 	owner: "gree",
 	jars: ["proprietary/system/framework/WfdCommon.jar"],
 }
+
 
 prebuilt_etc_xml {
 	name: "ReferenceFeature",
@@ -189,6 +204,7 @@ prebuilt_etc_xml {
 	soc_specific: true,
 }
 
+
 cc_prebuilt_binary {
 	name: "chargeonlymode",
 	owner: "gree",
@@ -196,6 +212,7 @@ cc_prebuilt_binary {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 
 cc_prebuilt_library_shared {
@@ -217,6 +234,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "com.qualcomm.qti.wifidisplayhal@1.0",
 	owner: "gree",
@@ -232,6 +250,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "libFileMux",
@@ -252,6 +271,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libOmxMux",
 	owner: "gree",
@@ -267,6 +287,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "libmmosal",
@@ -287,6 +308,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libmmparser_lite",
 	owner: "gree",
@@ -306,6 +328,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libmmrtpdecoder",
 	owner: "gree",
@@ -321,6 +344,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "libmmrtpencoder",
@@ -338,6 +362,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libwfdavenhancements",
 	owner: "gree",
@@ -353,6 +378,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "libwfdclient",
@@ -373,6 +399,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libwfdcodecv4l2",
 	owner: "gree",
@@ -388,6 +415,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "libwfdcommonutils",
@@ -405,6 +433,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libwfdconfigutils",
 	owner: "gree",
@@ -420,6 +449,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "libwfdmminterface",
@@ -437,6 +467,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libwfdmmsink",
 	owner: "gree",
@@ -453,6 +484,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libwfdmmsrc",
 	owner: "gree",
@@ -468,6 +500,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "libwfdnative",
@@ -488,6 +521,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libwfdrtsp",
 	owner: "gree",
@@ -503,6 +537,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "libwfdservice",
@@ -520,6 +555,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libwfdsm",
 	owner: "gree",
@@ -535,6 +571,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "libwfduibcinterface",
@@ -552,6 +589,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libwfduibcsink",
 	owner: "gree",
@@ -567,6 +605,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "libwfduibcsinkinterface",
@@ -584,6 +623,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libwfduibcsrc",
 	owner: "gree",
@@ -600,6 +640,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "libwfduibcsrcinterface",
 	owner: "gree",
@@ -615,6 +656,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_prod_libaptXHD_encoder",
@@ -634,6 +676,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_prod_libaptX_encoder",
 	owner: "gree",
@@ -651,6 +694,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_sext_com_qualcomm_qti_dpm_api_1_0",
@@ -670,6 +714,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_sext_com_qualcomm_qti_imscmservice_1_0",
 	owner: "gree",
@@ -687,6 +732,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_sext_com_quicinc_cne_api_1_0",
@@ -706,6 +752,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_sext_com_quicinc_cne_api_1_1",
 	owner: "gree",
@@ -723,6 +770,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_sext_com_quicinc_cne_constants_1_0",
@@ -742,6 +790,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_sext_com_quicinc_cne_constants_2_0",
 	owner: "gree",
@@ -759,6 +808,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_sext_com_quicinc_cne_constants_2_1",
@@ -778,6 +828,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_sext_lib_imscamera",
 	owner: "gree",
@@ -795,6 +846,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_sext_lib_imsvideocodec",
@@ -814,6 +866,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_sext_lib_imsvt",
 	owner: "gree",
@@ -831,6 +884,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_sext_lib_imsvtextutils",
@@ -850,6 +904,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_sext_lib_imsvtutils",
 	owner: "gree",
@@ -867,6 +922,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_sext_libdiag_system",
@@ -886,6 +942,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_sext_libdpmctmgr",
 	owner: "gree",
@@ -903,6 +960,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_sext_libdpmfdmgr",
@@ -922,6 +980,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_sext_libdpmframework",
 	owner: "gree",
@@ -939,6 +998,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_sext_libdpmtcm",
@@ -958,6 +1018,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_sext_libimscamera_jni",
 	owner: "gree",
@@ -975,6 +1036,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_sext_libimsmedia_jni",
@@ -994,6 +1056,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_sext_librcc",
 	owner: "gree",
@@ -1011,6 +1074,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_sext_vendor_qti_imsrtpservice_1_0",
@@ -1030,6 +1094,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_com_qualcomm_qti_ant_1_0",
 	owner: "gree",
@@ -1047,6 +1112,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_com_qualcomm_qti_ant_1_0_vendor",
@@ -1066,6 +1132,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_com_qualcomm_qti_dpm_api_1_0",
 	owner: "gree",
@@ -1083,6 +1150,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_com_qualcomm_qti_imscmservice_1_0_vendor",
@@ -1102,6 +1170,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_com_qualcomm_qti_wifidisplayhal_1_0_halimpl",
 	owner: "gree",
@@ -1119,6 +1188,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_com_qualcomm_qti_wifidisplayhal_1_0",
@@ -1138,6 +1208,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_lib_imsSDP",
 	owner: "gree",
@@ -1155,6 +1226,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_lib_imscmservice",
@@ -1174,6 +1246,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_lib_imsdpl",
 	owner: "gree",
@@ -1191,6 +1264,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_lib_imsqimf",
@@ -1210,6 +1284,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_lib_imsxml",
 	owner: "gree",
@@ -1227,6 +1302,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_lib_rtpcommon",
@@ -1246,6 +1322,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_lib_rtpcore",
 	owner: "gree",
@@ -1263,6 +1340,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_lib_rtpdaemoninterface",
@@ -1282,6 +1360,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_lib_rtpsl",
 	owner: "gree",
@@ -1300,6 +1379,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_lib_uceservice",
 	owner: "gree",
@@ -1317,6 +1397,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libC2D2",
@@ -1339,6 +1420,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libCB",
 	owner: "gree",
@@ -1360,6 +1442,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libDRPlugin",
 	owner: "gree",
@@ -1377,6 +1460,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libGPreqcancel",
@@ -1396,6 +1480,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libGPreqcancel_svc",
 	owner: "gree",
@@ -1413,6 +1498,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxAacDec",
@@ -1432,6 +1518,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxAlacDec",
 	owner: "gree",
@@ -1449,6 +1536,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxAlacDecSw",
@@ -1468,6 +1556,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxAmrDec",
 	owner: "gree",
@@ -1485,6 +1574,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxAmrwbplusDec",
@@ -1504,6 +1594,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxApeDec",
 	owner: "gree",
@@ -1521,6 +1612,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxApeDecSw",
@@ -1540,6 +1632,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxEvrcDec",
 	owner: "gree",
@@ -1557,6 +1650,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxQcelp13Dec",
@@ -1576,6 +1670,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxVideoDSMode",
 	owner: "gree",
@@ -1593,6 +1688,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxVpp",
@@ -1612,6 +1708,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOmxWmaDec",
 	owner: "gree",
@@ -1629,6 +1726,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libOpenCL",
@@ -1651,6 +1749,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libQSEEComAPI",
 	owner: "gree",
@@ -1671,6 +1770,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libRSDriver_adreno",
@@ -1693,6 +1793,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libacdb_fts",
 	owner: "gree",
@@ -1713,6 +1814,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libacdbloader",
@@ -1735,6 +1837,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libacdbrtac",
 	owner: "gree",
@@ -1755,6 +1858,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libadiertac",
@@ -1777,6 +1881,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libadm",
 	owner: "gree",
@@ -1795,6 +1900,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libadpcmdec",
 	owner: "gree",
@@ -1812,6 +1918,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libadreno_utils",
@@ -1834,6 +1941,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libadsp_default_listener",
 	owner: "gree",
@@ -1855,6 +1963,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libadsp_hvx_callback_skel",
 	owner: "gree",
@@ -1873,6 +1982,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libadsp_hvx_stub",
 	owner: "gree",
@@ -1890,6 +2000,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libadsprpc",
@@ -1912,6 +2023,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libaudcal",
 	owner: "gree",
@@ -1932,6 +2044,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libaudioalsa",
@@ -1954,6 +2067,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libbccQTI",
 	owner: "gree",
@@ -1975,6 +2089,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libbt_hidlclient",
 	owner: "gree",
@@ -1993,6 +2108,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libbtnv",
 	owner: "gree",
@@ -2010,6 +2126,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libc2d30_bltlib",
@@ -2032,6 +2149,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libcacertclient",
 	owner: "gree",
@@ -2049,6 +2167,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libcne",
@@ -2068,6 +2187,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libcneapiclient",
 	owner: "gree",
@@ -2085,6 +2205,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libcneoplookup",
@@ -2104,6 +2225,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libcneqmiutils",
 	owner: "gree",
@@ -2121,6 +2243,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libconfigdb",
@@ -2140,6 +2263,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libdataitems",
 	owner: "gree",
@@ -2157,6 +2281,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libdiag",
@@ -2179,6 +2304,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libdisp_aba",
 	owner: "gree",
@@ -2196,6 +2322,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libdpmqmihal",
@@ -2215,6 +2342,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libdrmfs",
 	owner: "gree",
@@ -2232,6 +2360,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libdrmtime",
@@ -2251,6 +2380,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libdrplugin_client",
 	owner: "gree",
@@ -2268,6 +2398,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libdsi_netctrl",
@@ -2290,6 +2421,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libdsutils",
 	owner: "gree",
@@ -2311,6 +2443,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libevent_observer",
 	owner: "gree",
@@ -2328,6 +2461,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libfastcvadsp_stub",
@@ -2350,6 +2484,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libfastcvopt",
 	owner: "gree",
@@ -2371,6 +2506,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libflp",
 	owner: "gree",
@@ -2389,6 +2525,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libgeofence",
 	owner: "gree",
@@ -2406,6 +2543,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libgpustats",
@@ -2428,6 +2566,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libgsl",
 	owner: "gree",
@@ -2448,6 +2587,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libhdr_tm",
@@ -2470,6 +2610,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libidl",
 	owner: "gree",
@@ -2491,6 +2632,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libizat_client_api",
 	owner: "gree",
@@ -2508,6 +2650,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libizat_core",
@@ -2527,59 +2670,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
-cc_prebuilt_library_shared {
-	name: "gree_vend_libjpegdhw",
-	owner: "gree",
-	stem: "libjpegdhw",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libjpegdhw.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libjpegdmahw",
-	owner: "gree",
-	stem: "libjpegdmahw",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libjpegdmahw.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libjpegehw",
-	owner: "gree",
-	stem: "libjpegehw",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libjpegehw.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_liblbs_core",
@@ -2599,6 +2689,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_liblearningmodule",
 	owner: "gree",
@@ -2616,6 +2707,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libllvm_glnext",
@@ -2638,6 +2730,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libllvm_qcom",
 	owner: "gree",
@@ -2659,6 +2752,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libloc_api_v02",
 	owner: "gree",
@@ -2676,6 +2770,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libloc_ds_api",
@@ -2695,6 +2790,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_liblowi_client",
 	owner: "gree",
@@ -2712,6 +2808,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_liblowi_wifihal",
@@ -2731,6 +2828,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_liblqe",
 	owner: "gree",
@@ -2748,6 +2846,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libmdmdetect",
@@ -2770,6 +2869,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libmdsprpc",
 	owner: "gree",
@@ -2791,6 +2891,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libmeters",
 	owner: "gree",
@@ -2808,6 +2909,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libmm_qcamera",
@@ -2827,221 +2929,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_c2d_module",
-	owner: "gree",
-	stem: "libmmcamera2_c2d_module",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_c2d_module.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_cpp_module",
-	owner: "gree",
-	stem: "libmmcamera2_cpp_module",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_cpp_module.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_frame_algorithm",
-	owner: "gree",
-	stem: "libmmcamera2_frame_algorithm",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_frame_algorithm.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_iface_modules",
-	owner: "gree",
-	stem: "libmmcamera2_iface_modules",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_iface_modules.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_imglib_modules",
-	owner: "gree",
-	stem: "libmmcamera2_imglib_modules",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_imglib_modules.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_is",
-	owner: "gree",
-	stem: "libmmcamera2_is",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_is.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_isp_modules",
-	owner: "gree",
-	stem: "libmmcamera2_isp_modules",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_isp_modules.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_mct",
-	owner: "gree",
-	stem: "libmmcamera2_mct",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_mct.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_pp_buf_mgr",
-	owner: "gree",
-	stem: "libmmcamera2_pp_buf_mgr",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_pp_buf_mgr.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_pproc_modules",
-	owner: "gree",
-	stem: "libmmcamera2_pproc_modules",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_pproc_modules.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_q3a_core",
-	owner: "gree",
-	stem: "libmmcamera2_q3a_core",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_q3a_core.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera2_stats_algorithm",
-	owner: "gree",
-	stem: "libmmcamera2_stats_algorithm",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera2_stats_algorithm.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libmmcamera2_vpe_module",
@@ -3061,6 +2948,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libmmcamera2_wnr_module",
 	owner: "gree",
@@ -3079,95 +2967,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_dbg",
-	owner: "gree",
-	stem: "libmmcamera_dbg",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_dbg.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_dummyalgo",
-	owner: "gree",
-	stem: "libmmcamera_dummyalgo",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_dummyalgo.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_eebinparse",
-	owner: "gree",
-	stem: "libmmcamera_eebinparse",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_eebinparse.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_eeprom_util",
-	owner: "gree",
-	stem: "libmmcamera_eeprom_util",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_eeprom_util.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_eztune_module",
-	owner: "gree",
-	stem: "libmmcamera_eztune_module",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_eztune_module.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libmmcamera_faceproc",
@@ -3187,995 +2986,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_hdr_gb_lib",
-	owner: "gree",
-	stem: "libmmcamera_hdr_gb_lib",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_hdr_gb_lib.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_hvx_add_constant",
-	owner: "gree",
-	stem: "libmmcamera_hvx_add_constant",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_hvx_add_constant.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_hvx_grid_sum",
-	owner: "gree",
-	stem: "libmmcamera_hvx_grid_sum",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_hvx_grid_sum.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_hvx_zzHDR",
-	owner: "gree",
-	stem: "libmmcamera_hvx_zzHDR",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_hvx_zzHDR.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_imglib",
-	owner: "gree",
-	stem: "libmmcamera_imglib",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_imglib.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_imglib_faceproc_adspstub",
-	owner: "gree",
-	stem: "libmmcamera_imglib_faceproc_adspstub",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_imglib_faceproc_adspstub.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_abf47",
-	owner: "gree",
-	stem: "libmmcamera_isp_abf47",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_abf47.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_aec_bg_stats47",
-	owner: "gree",
-	stem: "libmmcamera_isp_aec_bg_stats47",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_aec_bg_stats47.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_bf_stats47",
-	owner: "gree",
-	stem: "libmmcamera_isp_bf_stats47",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_bf_stats47.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_bg_stats46",
-	owner: "gree",
-	stem: "libmmcamera_isp_bg_stats46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_bg_stats46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_bhist_stats44",
-	owner: "gree",
-	stem: "libmmcamera_isp_bhist_stats44",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_bhist_stats44.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_black_level47",
-	owner: "gree",
-	stem: "libmmcamera_isp_black_level47",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_black_level47.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_bpc47",
-	owner: "gree",
-	stem: "libmmcamera_isp_bpc47",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_bpc47.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_cac47",
-	owner: "gree",
-	stem: "libmmcamera_isp_cac47",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_cac47.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_chroma_enhan40",
-	owner: "gree",
-	stem: "libmmcamera_isp_chroma_enhan40",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_chroma_enhan40.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_chroma_suppress40",
-	owner: "gree",
-	stem: "libmmcamera_isp_chroma_suppress40",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_chroma_suppress40.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_clamp_encoder40",
-	owner: "gree",
-	stem: "libmmcamera_isp_clamp_encoder40",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_clamp_encoder40.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_clamp_video40",
-	owner: "gree",
-	stem: "libmmcamera_isp_clamp_video40",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_clamp_video40.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_clamp_viewfinder40",
-	owner: "gree",
-	stem: "libmmcamera_isp_clamp_viewfinder40",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_clamp_viewfinder40.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_color_correct46",
-	owner: "gree",
-	stem: "libmmcamera_isp_color_correct46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_color_correct46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_color_xform_encoder46",
-	owner: "gree",
-	stem: "libmmcamera_isp_color_xform_encoder46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_color_xform_encoder46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_color_xform_video46",
-	owner: "gree",
-	stem: "libmmcamera_isp_color_xform_video46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_color_xform_video46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_color_xform_viewfinder46",
-	owner: "gree",
-	stem: "libmmcamera_isp_color_xform_viewfinder46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_color_xform_viewfinder46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_cs_stats46",
-	owner: "gree",
-	stem: "libmmcamera_isp_cs_stats46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_cs_stats46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_demosaic47",
-	owner: "gree",
-	stem: "libmmcamera_isp_demosaic47",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_demosaic47.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_demux40",
-	owner: "gree",
-	stem: "libmmcamera_isp_demux40",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_demux40.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_fovcrop_encoder46",
-	owner: "gree",
-	stem: "libmmcamera_isp_fovcrop_encoder46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_fovcrop_encoder46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_fovcrop_video46",
-	owner: "gree",
-	stem: "libmmcamera_isp_fovcrop_video46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_fovcrop_video46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_fovcrop_viewfinder46",
-	owner: "gree",
-	stem: "libmmcamera_isp_fovcrop_viewfinder46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_fovcrop_viewfinder46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_gamma44",
-	owner: "gree",
-	stem: "libmmcamera_isp_gamma44",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_gamma44.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_gic46",
-	owner: "gree",
-	stem: "libmmcamera_isp_gic46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_gic46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_gtm46",
-	owner: "gree",
-	stem: "libmmcamera_isp_gtm46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_gtm46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_hdr46",
-	owner: "gree",
-	stem: "libmmcamera_isp_hdr46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_hdr46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_hdr_be_stats46",
-	owner: "gree",
-	stem: "libmmcamera_isp_hdr_be_stats46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_hdr_be_stats46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_ihist_stats46",
-	owner: "gree",
-	stem: "libmmcamera_isp_ihist_stats46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_ihist_stats46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_linearization40",
-	owner: "gree",
-	stem: "libmmcamera_isp_linearization40",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_linearization40.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_ltm47",
-	owner: "gree",
-	stem: "libmmcamera_isp_ltm47",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_ltm47.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_mce40",
-	owner: "gree",
-	stem: "libmmcamera_isp_mce40",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_mce40.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_mesh_rolloff44",
-	owner: "gree",
-	stem: "libmmcamera_isp_mesh_rolloff44",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_mesh_rolloff44.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_pedestal_correct46",
-	owner: "gree",
-	stem: "libmmcamera_isp_pedestal_correct46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_pedestal_correct46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_rs_stats46",
-	owner: "gree",
-	stem: "libmmcamera_isp_rs_stats46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_rs_stats46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_scaler_encoder46",
-	owner: "gree",
-	stem: "libmmcamera_isp_scaler_encoder46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_scaler_encoder46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_scaler_video46",
-	owner: "gree",
-	stem: "libmmcamera_isp_scaler_video46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_scaler_video46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_scaler_viewfinder46",
-	owner: "gree",
-	stem: "libmmcamera_isp_scaler_viewfinder46",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_scaler_viewfinder46.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_sce40",
-	owner: "gree",
-	stem: "libmmcamera_isp_sce40",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_sce40.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_snr47",
-	owner: "gree",
-	stem: "libmmcamera_isp_snr47",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_snr47.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_isp_sub_module",
-	owner: "gree",
-	stem: "libmmcamera_isp_sub_module",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_isp_sub_module.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_pdaf",
-	owner: "gree",
-	stem: "libmmcamera_pdaf",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_pdaf.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_pdafcamif",
-	owner: "gree",
-	stem: "libmmcamera_pdafcamif",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_pdafcamif.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_ppbase_module",
-	owner: "gree",
-	stem: "libmmcamera_ppbase_module",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_ppbase_module.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_thread_services",
-	owner: "gree",
-	stem: "libmmcamera_thread_services",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_thread_services.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_tintless_algo",
-	owner: "gree",
-	stem: "libmmcamera_tintless_algo",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_tintless_algo.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_tintless_bg_pca_algo",
-	owner: "gree",
-	stem: "libmmcamera_tintless_bg_pca_algo",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_tintless_bg_pca_algo.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_tuning",
-	owner: "gree",
-	stem: "libmmcamera_tuning",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_tuning.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmcamera_tuning_lookup",
-	owner: "gree",
-	stem: "libmmcamera_tuning_lookup",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmcamera_tuning_lookup.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libmmcamera_vpu_module",
@@ -4195,23 +3005,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmjpeg",
-	owner: "gree",
-	stem: "libmmjpeg",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmjpeg.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libmmosal_proprietary",
@@ -4231,41 +3024,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmqjpeg_codec",
-	owner: "gree",
-	stem: "libmmqjpeg_codec",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmqjpeg_codec.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libmmqjpegdma",
-	owner: "gree",
-	stem: "libmmqjpegdma",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libmmqjpegdma.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libnetmgr",
@@ -4284,6 +3042,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libperfgluelayer",
@@ -4306,6 +3065,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libperipheral_client",
 	owner: "gree",
@@ -4323,6 +3083,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqcci_legacy",
@@ -4345,6 +3106,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqcmaputils",
 	owner: "gree",
@@ -4362,6 +3124,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqdi",
@@ -4384,6 +3147,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqdp",
 	owner: "gree",
@@ -4405,6 +3169,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqisl",
 	owner: "gree",
@@ -4422,6 +3187,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqmi",
@@ -4444,6 +3210,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqmi_cci",
 	owner: "gree",
@@ -4464,6 +3231,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqmi_client_helper",
@@ -4486,6 +3254,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqmi_client_qmux",
 	owner: "gree",
@@ -4506,6 +3275,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqmi_common_so",
@@ -4528,6 +3298,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqmi_csi",
 	owner: "gree",
@@ -4548,6 +3319,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqmi_encdec",
@@ -4570,6 +3342,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqminvapi",
 	owner: "gree",
@@ -4587,6 +3360,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqmiservices",
@@ -4609,59 +3383,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
-cc_prebuilt_library_shared {
-	name: "gree_vend_libqomx_jpegdec",
-	owner: "gree",
-	stem: "libqomx_jpegdec",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libqomx_jpegdec.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libqomx_jpegenc",
-	owner: "gree",
-	stem: "libqomx_jpegenc",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libqomx_jpegenc.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "gree_vend_libqomx_jpegenc_pipe",
-	owner: "gree",
-	stem: "libqomx_jpegenc_pipe",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libqomx_jpegenc_pipe.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqrtr",
@@ -4681,6 +3402,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqsocket",
 	owner: "gree",
@@ -4698,6 +3420,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqti_perfd_client",
@@ -4720,6 +3443,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqti_perfd",
 	owner: "gree",
@@ -4740,6 +3464,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqti_util",
@@ -4762,6 +3487,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libqtigef",
 	owner: "gree",
@@ -4783,6 +3509,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libreffeature",
 	owner: "gree",
@@ -4800,6 +3527,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libril_qc_ltedirectdisc",
@@ -4819,6 +3547,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libril_qc_qmi_1",
 	owner: "gree",
@@ -4836,6 +3565,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libril_qc_radioconfig",
@@ -4855,6 +3585,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libril_qcril_hook_oem",
 	owner: "gree",
@@ -4872,6 +3603,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_librilqmiservices",
@@ -4891,6 +3623,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_librpmb",
 	owner: "gree",
@@ -4908,6 +3641,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_librs_adreno",
@@ -4930,6 +3664,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_librs_adreno_sha1",
 	owner: "gree",
@@ -4950,6 +3685,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libscalar",
@@ -4972,6 +3708,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libsdm_color",
 	owner: "gree",
@@ -4992,6 +3729,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libsdm_diag",
@@ -5014,6 +3752,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libsdmextension",
 	owner: "gree",
@@ -5035,23 +3774,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
-cc_prebuilt_library_shared {
-	name: "gree_vend_libsensor1",
-	owner: "gree",
-	stem: "libsensor1",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libsensor1.so"],
-		},
-	},
-	compile_multilib: "32",
-	soc_specific: true,
-	check_elf_files: false,
-	prefer: true,
-}
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libsensor_reg",
@@ -5071,6 +3793,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libsettings",
 	owner: "gree",
@@ -5088,6 +3811,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libsmemlog",
@@ -5110,6 +3834,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libsmwrapper",
 	owner: "gree",
@@ -5127,6 +3852,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libssd",
@@ -5146,6 +3872,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libsystem_health_mon",
 	owner: "gree",
@@ -5163,6 +3890,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libthermalioctl",
@@ -5182,6 +3910,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libtime_genoff",
 	owner: "gree",
@@ -5199,6 +3928,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libtinyxml2_1",
@@ -5221,6 +3951,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libulp2",
 	owner: "gree",
@@ -5238,6 +3969,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libvpplibrary",
@@ -5257,6 +3989,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libvqzip",
 	owner: "gree",
@@ -5274,6 +4007,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libwfdcommonutils_proprietary",
@@ -5293,6 +4027,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libwfdhaldsmanager",
 	owner: "gree",
@@ -5310,6 +4045,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libwfdhdcpcp",
@@ -5329,6 +4065,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libwfdmmservice",
 	owner: "gree",
@@ -5346,6 +4083,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libwfdmodulehdcpsession",
@@ -5365,6 +4103,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libwms",
 	owner: "gree",
@@ -5382,6 +4121,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libwqe",
@@ -5401,6 +4141,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libwvhidl",
 	owner: "gree",
@@ -5418,6 +4159,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libxml",
@@ -5437,6 +4179,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_libxtadapter",
 	owner: "gree",
@@ -5454,6 +4197,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_libxtwifi_ulp_adaptor",
@@ -5473,6 +4217,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_sensors_ssc",
 	owner: "gree",
@@ -5490,6 +4235,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_display_color_1_0",
@@ -5509,6 +4255,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_display_color_1_1",
 	owner: "gree",
@@ -5526,6 +4273,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_display_color_1_2",
@@ -5545,6 +4293,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_display_postproc_1_0",
 	owner: "gree",
@@ -5562,6 +4311,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_data_factory_1_0",
@@ -5581,6 +4331,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_data_factory_2_0",
 	owner: "gree",
@@ -5598,6 +4349,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_gnss_1_0_vendor",
@@ -5617,6 +4369,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_alarm_1_0",
 	owner: "gree",
@@ -5634,6 +4387,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_cacert_1_0",
@@ -5653,6 +4407,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_data_cne_internal_api_1_0",
 	owner: "gree",
@@ -5670,6 +4425,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_data_cne_internal_constants_1_0",
@@ -5689,6 +4445,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_data_cne_internal_server_1_0",
 	owner: "gree",
@@ -5706,6 +4463,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_data_connection_1_0",
@@ -5725,6 +4483,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_data_connection_1_1",
 	owner: "gree",
@@ -5742,6 +4501,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_data_dynamicdds_1_0",
@@ -5761,6 +4521,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_data_iwlan_1_0",
 	owner: "gree",
@@ -5778,6 +4539,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_data_latency_1_0",
@@ -5797,6 +4559,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_data_qmi_1_0",
 	owner: "gree",
@@ -5814,6 +4577,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_fm_1_0",
@@ -5833,6 +4597,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_fm_1_0_vendor",
 	owner: "gree",
@@ -5850,6 +4615,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_radio_am_1_0_vendor",
@@ -5869,6 +4635,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_radio_atcmdfwd_1_0_vendor",
 	owner: "gree",
@@ -5886,6 +4653,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_radio_ims_1_0_vendor",
@@ -5905,6 +4673,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_radio_lpa_1_0_vendor",
 	owner: "gree",
@@ -5922,6 +4691,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_radio_qcrilhook_1_0_vendor",
@@ -5941,6 +4711,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_radio_qtiradio_1_0_vendor",
 	owner: "gree",
@@ -5958,6 +4729,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_radio_uim_1_0_vendor",
@@ -5977,6 +4749,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_radio_uim_remote_client_1_0_vendor",
 	owner: "gree",
@@ -5994,6 +4767,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_hardware_radio_uim_remote_server_1_0_vendor",
@@ -6013,6 +4787,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_ims_rcsconfig_1_0",
 	owner: "gree",
@@ -6030,6 +4805,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_imsrtpservice_1_0_service_Impl",
@@ -6049,6 +4825,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_imsrtpservice_1_0_vendor",
 	owner: "gree",
@@ -6067,6 +4844,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_vendor_qti_latency_2_0",
 	owner: "gree",
@@ -6084,6 +4862,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_egl_eglSubDriverAndroid",
@@ -6107,6 +4886,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_egl_libEGL_adreno",
 	owner: "gree",
@@ -6128,6 +4908,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_egl_libGLESv1_CM_adreno",
@@ -6151,6 +4932,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_egl_libGLESv2_adreno",
 	owner: "gree",
@@ -6172,6 +4954,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_egl_libQTapGLES",
@@ -6195,6 +4978,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_egl_libq3dtools_adreno",
 	owner: "gree",
@@ -6216,6 +5000,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_egl_libq3dtools_esx",
@@ -6239,6 +5024,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_hw_activity_recognition_msm8996",
 	owner: "gree",
@@ -6261,6 +5047,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_hw_android_hardware_bluetooth_1_0_impl_qti",
 	owner: "gree",
@@ -6280,6 +5067,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_hw_com_qualcomm_qti_ant_1_0_impl",
 	owner: "gree",
@@ -6298,6 +5086,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_hw_gatekeeper_msm8996",
@@ -6321,6 +5110,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_hw_keystore_msm8996",
 	owner: "gree",
@@ -6342,6 +5132,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_hw_sound_trigger_primary_msm8996",
@@ -6365,6 +5156,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_hw_vendor_qti_hardware_alarm_1_0_impl",
 	owner: "gree",
@@ -6383,6 +5175,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_hw_vulkan_msm8996",
@@ -6406,6 +5199,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libadsp_fd_skel",
 	owner: "gree",
@@ -6424,6 +5218,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libadsp_hvx_add_constant",
@@ -6444,6 +5239,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libadsp_hvx_skel",
 	owner: "gree",
@@ -6462,6 +5258,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libadsp_hvx_stats",
@@ -6482,6 +5279,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libadsp_hvx_zzhdr_BGGR",
 	owner: "gree",
@@ -6500,6 +5298,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libadsp_hvx_zzhdr_RGGB",
@@ -6520,6 +5319,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libapps_mem_heap",
 	owner: "gree",
@@ -6538,6 +5338,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libdspCV_skel",
@@ -6558,6 +5359,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libexternal_dog_skel",
 	owner: "gree",
@@ -6576,6 +5378,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libfastcvadsp",
@@ -6596,6 +5399,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libfastcvadsp_skel",
 	owner: "gree",
@@ -6614,6 +5418,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libobjectMattingApp_skel",
@@ -6634,6 +5439,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libscveBlobDescriptor_skel",
 	owner: "gree",
@@ -6652,6 +5458,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libscveCleverCapture_skel",
@@ -6672,6 +5479,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libscveObjectSegmentation_skel",
 	owner: "gree",
@@ -6690,6 +5498,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libscveT2T_skel",
@@ -6710,6 +5519,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libscveTextReco_skel",
 	owner: "gree",
@@ -6728,6 +5538,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libvpp_frc",
@@ -6748,6 +5559,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_libvpp_svc_skel",
 	owner: "gree",
@@ -6766,6 +5578,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_rfsa_adsp_us_syncproximity",
@@ -6786,6 +5599,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_sensors_qcci_libqmi_cci",
 	owner: "gree",
@@ -6804,6 +5618,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_soundfx_libasphere",
@@ -6827,6 +5642,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_soundfx_libdirac",
 	owner: "gree",
@@ -6845,6 +5661,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_soundfx_libqcbassboost",
@@ -6868,6 +5685,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_soundfx_libqcreverb",
 	owner: "gree",
@@ -6890,6 +5708,7 @@ cc_prebuilt_library_shared {
 	prefer: true,
 }
 
+
 cc_prebuilt_library_shared {
 	name: "gree_vend_soundfx_libqcvirt",
 	owner: "gree",
@@ -6911,6 +5730,7 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
 
 cc_prebuilt_library_shared {
 	name: "gree_vend_soundfx_libshoebox",

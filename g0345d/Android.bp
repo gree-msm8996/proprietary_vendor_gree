@@ -23,3 +23,63 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
+cc_prebuilt_library_shared {
+	name: "libesepm",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libesepm.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libesepm.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "mmi_nfc",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/mmi_nfc.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/mmi_nfc.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libp61-jcop-kit",
+	owner: "gree",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm: {
+			srcs: ["proprietary/vendor/lib/libp61-jcop-kit.so"],
+		},
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libp61-jcop-kit.so"],
+		},
+	},
+	compile_multilib: "both",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}

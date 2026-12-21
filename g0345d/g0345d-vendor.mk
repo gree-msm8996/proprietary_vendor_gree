@@ -13,7 +13,10 @@ PRODUCT_SOONG_NAMESPACES += \
 # System-side NFC NDEF shim is installed as a both-arch Soong prebuilt so
 # 32-bit and 64-bit ELF sources do not collapse into one PRODUCT_COPY_FILES target.
 PRODUCT_PACKAGES += \
-    libnfc_ndef
+    libnfc_ndef \
+    libesepm \
+    mmi_nfc \
+    libp61-jcop-kit
 
 PRODUCT_COPY_FILES += \
     vendor/gree/g0345d/proprietary/system/etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb:$(TARGET_COPY_OUT_SYSTEM)/etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb \
@@ -222,17 +225,10 @@ PRODUCT_COPY_FILES += \
     vendor/gree/g0345d/proprietary/vendor/bin/esepmdaemon:$(TARGET_COPY_OUT_VENDOR)/bin/esepmdaemon \
     vendor/gree/g0345d/proprietary/vendor/firmware/libpn548ad_fw.so:$(TARGET_COPY_OUT_VENDOR)/firmware/libpn548ad_fw.so \
     vendor/gree/g0345d/proprietary/vendor/lib64/hw/nfc_nci.gree.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/nfc_nci.gree.default.so \
-    vendor/gree/g0345d/proprietary/vendor/lib64/libesepm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libesepm.so \
     vendor/gree/g0345d/proprietary/vendor/lib64/libgrnfc-nci.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgrnfc-nci.so \
     vendor/gree/g0345d/proprietary/vendor/lib64/libgrnfc_nci_jni.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgrnfc_nci_jni.so \
-    vendor/gree/g0345d/proprietary/vendor/lib64/mmi_nfc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mmi_nfc.so \
-    vendor/gree/g0345d/proprietary/vendor/lib64/libp61-jcop-kit.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libp61-jcop-kit.so \
-    vendor/gree/g0345d/proprietary/vendor/lib/libesepm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libesepm.so \
-    vendor/gree/g0345d/proprietary/vendor/lib/mmi_nfc.so:$(TARGET_COPY_OUT_VENDOR)/lib/mmi_nfc.so \
-    vendor/gree/g0345d/proprietary/vendor/lib/libp61-jcop-kit.so:$(TARGET_COPY_OUT_VENDOR)/lib/libp61-jcop-kit.so \
     vendor/gree/g0345d/proprietary/system/etc/permissions/com.nxp.nfc.gree.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.nxp.nfc.gree.xml \
     vendor/gree/g0345d/proprietary/system/etc/permissions/com.nxp.mifare.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.nxp.mifare.xml \
     vendor/gree/g0345d/proprietary/system/framework/com.nxp.nfc.gree.jar:$(TARGET_COPY_OUT_SYSTEM)/framework/com.nxp.nfc.gree.jar \
-    vendor/gree/g0345d/proprietary/system/lib64/libhardware_legacy.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libhardware_legacy.so \
     vendor/gree/g0345d/proprietary/vendor/lib64/libfpalgorithm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfpalgorithm.so \
     vendor/gree/g0345d/proprietary/vendor/lib64/libfp_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfp_client.so
