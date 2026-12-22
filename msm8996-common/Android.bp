@@ -5753,3 +5753,79 @@ cc_prebuilt_library_shared {
 	check_elf_files: false,
 	prefer: true,
 }
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_liblocationservice_glue",
+	owner: "gree",
+	stem: "liblocationservice_glue",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/liblocationservice_glue.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libslimclient",
+	owner: "gree",
+	stem: "libslimclient",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libslimclient.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libpdmapper",
+	owner: "gree",
+	stem: "libpdmapper",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libpdmapper.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libqdma_file_agent",
+	owner: "gree",
+	stem: "libqdma_file_agent",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libqdma_file_agent.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+

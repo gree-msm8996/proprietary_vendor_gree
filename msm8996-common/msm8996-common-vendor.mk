@@ -297,6 +297,10 @@ COMMON_GREE_VEND_PACKAGES := \
     gree_vend_libizat_client_api \
     gree_vend_libizat_core \
     gree_vend_liblbs_core \
+    gree_vend_liblocationservice_glue \
+    gree_vend_libslimclient \
+    gree_vend_libpdmapper \
+    gree_vend_libqdma_file_agent \
     gree_vend_liblearningmodule \
     gree_vend_libllvm_glnext \
     gree_vend_libllvm_qcom \
