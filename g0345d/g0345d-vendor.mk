@@ -230,5 +230,4 @@ PRODUCT_COPY_FILES += \
     vendor/gree/g0345d/proprietary/system/etc/permissions/com.nxp.nfc.gree.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.nxp.nfc.gree.xml \
     vendor/gree/g0345d/proprietary/system/etc/permissions/com.nxp.mifare.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.nxp.mifare.xml \
     vendor/gree/g0345d/proprietary/system/framework/com.nxp.nfc.gree.jar:$(TARGET_COPY_OUT_SYSTEM)/framework/com.nxp.nfc.gree.jar \
-    vendor/gree/g0345d/proprietary/vendor/lib64/libfpalgorithm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfpalgorithm.so \
-    vendor/gree/g0345d/proprietary/vendor/lib64/libfp_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfp_client.so
+    vendor/gree/g0345d/proprietary/vendor/lib64/libfpalgorithm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfpalgorithm.so
