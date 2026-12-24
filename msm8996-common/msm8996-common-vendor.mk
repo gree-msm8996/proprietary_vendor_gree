@@ -319,6 +319,8 @@ COMMON_GREE_VEND_PACKAGES := \
     gree_vend_libmmcamera_vpu_module \
     gree_vend_libmmosal_proprietary \
     gree_vend_libnetmgr \
+    gree_vend_libnetmgr_common \
+    gree_vend_libnlnetmgr \
     gree_vend_libperfgluelayer \
     gree_vend_libperipheral_client \
     gree_vend_libqcci_legacy \

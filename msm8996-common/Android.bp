@@ -3045,6 +3045,44 @@ cc_prebuilt_library_shared {
 
 
 cc_prebuilt_library_shared {
+	name: "gree_vend_libnetmgr_common",
+	owner: "gree",
+	stem: "libnetmgr_common",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libnetmgr_common.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+
+cc_prebuilt_library_shared {
+	name: "gree_vend_libnlnetmgr",
+	owner: "gree",
+	stem: "libnlnetmgr",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libnlnetmgr.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+
+cc_prebuilt_library_shared {
 	name: "gree_vend_libperfgluelayer",
 	owner: "gree",
 	stem: "libperfgluelayer",
